@@ -1,5 +1,5 @@
 {
-  "name": "letta-mcp-server",
+  "name": "@iflow-mcp/letta-mcp-server",
   "version": "2.0.1",
   "description": "Model Context Protocol (MCP) server for Letta - provides tools for managing agents, memory, and passages",
   "keywords": [
